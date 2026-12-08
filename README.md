@@ -21,8 +21,8 @@ Open-Meteo는 API 키 없이 HTTPS로 사용할 수 있는 공개 API입니다. 
 
 ## 실행 및 배포 링크
 
+- GitHub Pages 배포 URL: https://hunhoonhun.github.io/26-w10-weather/
 - Netlify 배포 URL: 아직 배포하지 않음
-- GitHub Pages 배포 URL: 아직 배포하지 않음
 
 ## 커스터마이징한 부분
 
@@ -34,3 +34,4 @@ Open-Meteo는 API 키 없이 HTTPS로 사용할 수 있는 공개 API입니다. 
 - `npm run build`: 통과
 - `npm run lint`: 통과
 - 375px 화면에서 페이지 가로 넘침 없음, 검색 결과 선택 및 날씨 갱신 확인
+- GitHub Pages에서 화면 제공 확인; Netlify 이중 배포는 아직 완료하지 않음
